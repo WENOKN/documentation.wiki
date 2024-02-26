@@ -1,4 +1,4 @@
-[github](https://github.cm/)
+[github](https://github.com/WENOKN/graphgeneration)
 
 
 1. Log onto graphdb machine
